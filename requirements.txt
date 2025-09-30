@@ -1,0 +1,14 @@
+streamlit
+joblib
+numpy
+plotly
+scikit-learn
+pmdarima
+pandas
+matplotlib
+statsmodels
+urllib3
+requests
+scipy
+
+
